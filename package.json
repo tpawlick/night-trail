@@ -1,0 +1,25 @@
+{
+  "name": "night-trail",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Night Trail: White Mountain Apache raiders and a night horse raid in Sonora, 1850s (Vite + TypeScript + Three.js WebGPU)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "publish-site": "npm run build && node tools/publish.mjs",
+    "typecheck": "tsc --noEmit",
+    "stage": "node tools/stage.mjs",
+    "play": "node tools/play.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "playwright-core": "1.67.0-alpha-2026-12-17",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}
